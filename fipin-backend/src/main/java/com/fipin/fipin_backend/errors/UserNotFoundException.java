@@ -1,0 +1,7 @@
+package com.fipin.fipin_backend.errors;
+
+public class UserNotFoundException extends RuntimeException{
+    public UserNotFoundException(){
+      super("User not found.");
+    }
+}
